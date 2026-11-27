@@ -1,16 +1,35 @@
-## Hi there 👋
+# David Adewuyi
 
-<!--
-**harmlessone/harmlessone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Automation and Integration Specialist | Founder of Optimus Solution
 
-Here are some ideas to get you started:
+I design practical AI automation and integration systems that connect business tools, reduce repetitive work and create reliable handoffs between AI and human teams.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+- AI automation and multi-step business workflows
+- API, webhook and CRM integrations
+- Conversational AI and voice agents
+- Appointment booking, lead follow-up and customer enquiry systems
+- Internal operations, onboarding and document workflows
+- Testing, troubleshooting and process documentation
+
+## Selected automation work
+
+- **Dental clinic WhatsApp AI:** Designed a conversational workflow for common enquiries, appointment handling, Gmail confirmations and staff escalation.
+- **Senior-care voice platform:** Developed scheduled outbound voice interactions with caregiver alerts when conversations indicate possible emotional distress.
+- **Employee onboarding integration:** Connected Google Workspace, Okta, Slack, Asana and Notion in a coordinated onboarding workflow.
+- **AI-assisted reply intelligence:** Built connected workflows that monitor email replies, classify responses with Anthropic Claude and trigger follow-up paths.
+- **Invoice collection workflow:** Created an n8n process for finding invoice emails, deduplicating attachments, organising files in Google Drive and routing them to accounting.
+
+## Tools and platforms
+
+`n8n` · `Make.com` · `Vapi` · `Retell` · `OpenAI` · `Anthropic Claude` · `APIs` · `Webhooks` · `HubSpot` · `GoHighLevel` · `Google Workspace` · `Slack` · `Asana` · `Notion` · `Okta` · `WhatsApp automation`
+
+## Open to
+
+International remote roles, implementation partnerships and freelance projects involving AI automation, systems integration, conversational AI and voice AI.
+
+## Connect
+
+- [Optimus Solution](https://optimusolutions.org)
+- [LinkedIn](https://www.linkedin.com/in/david-adewuyi-269b8a382)
