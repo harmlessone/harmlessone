@@ -21,6 +21,11 @@ I design practical AI automation and integration systems that connect business t
 - **AI-assisted reply intelligence:** Built connected workflows that monitor email replies, classify responses with Anthropic Claude and trigger follow-up paths.
 - **Invoice collection workflow:** Created an n8n process for finding invoice emails, deduplicating attachments, organising files in Google Drive and routing them to accounting.
 
+## Engineering case studies
+
+- [Production-ready Voice AI assistant](case-studies/jarvis-voice-ai.md)
+- [Risk-controlled paper-trading and backtesting platform](case-studies/ai-paper-trading-platform.md)
+
 ## Tools and platforms
 
 `n8n` · `Make.com` · `Vapi` · `Retell` · `OpenAI` · `Anthropic Claude` · `APIs` · `Webhooks` · `HubSpot` · `GoHighLevel` · `Google Workspace` · `Slack` · `Asana` · `Notion` · `Okta` · `WhatsApp automation`
