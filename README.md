@@ -26,6 +26,7 @@ I design practical AI automation and integration systems that connect business t
 - [Production-ready Voice AI assistant](case-studies/jarvis-voice-ai.md)
 - [Risk-controlled paper-trading and backtesting platform](case-studies/ai-paper-trading-platform.md)
 - [Secure WhatsApp AI support and booking agent](case-studies/whatsapp-ai-support-agent.md)
+- [Secure AI invoice and payment follow-up agent](case-studies/ai-invoice-follow-up-agent.md)
 
 ## Tools and platforms
 
